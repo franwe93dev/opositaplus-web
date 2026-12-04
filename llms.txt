@@ -1,11 +1,11 @@
 # OpositaPlus
 
-> Aplicación para iPhone, iPad y Android con la que preparar, haciendo tests, las oposiciones de la Comunidad Autónoma de la Región de Murcia (CARM) y del Servicio Murciano de Salud (SMS), en España.
+> Aplicación para iPhone, iPad y Android con la que preparar, haciendo tests, las oposiciones de la Comunidad Autónoma de la Región de Murcia (CARM), del Servicio Murciano de Salud (SMS) y del Ayuntamiento de Murcia, en España.
 
 ## Qué es
 
-- **Ámbito:** solo oposiciones de la Región de Murcia. Dos administraciones convocantes: la Comunidad Autónoma (CARM) y el Servicio Murciano de Salud (SMS).
-- **Catálogo:** 99 oposiciones (53 de la CARM y 46 del SMS), con 2.704 temas distintos y 269.903 preguntas de test con corrección razonada.
+- **Ámbito:** solo oposiciones de la Región de Murcia. Tres administraciones convocantes: la Comunidad Autónoma (CARM), el Servicio Murciano de Salud (SMS) y, en la Administración local, el Ayuntamiento de Murcia.
+- **Catálogo:** 100 oposiciones (53 de la CARM, 46 del SMS y 1 del Ayuntamiento de Murcia), con 2.724 temas distintos y 271.903 preguntas de test con corrección razonada.
 - **Estructura de un tema:** como mínimo tres tests de veinte preguntas, más introducción, puntos clave y los artículos que hay que memorizar. Cada respuesta explica por qué es correcta y cita la norma en la que se apoya.
 - **Exámenes oficiales:** 257 exámenes del Servicio Murciano de Salud y de la Comunidad Autónoma, del turno libre y de promoción interna, transcritos de su cuadernillo, con la letra correcta de la plantilla oficial: 20.380 preguntas reales.
 - **Origen del temario:** cada oposición usa el programa publicado en su propia convocatoria (BORM o portal del SMS). La página de cada oposición cita la Orden o Resolución concreta y enlaza su PDF oficial.
@@ -17,7 +17,7 @@
 ## Páginas principales
 
 - [Inicio](https://opositaplus.app/): qué es la app, cómo se estudia un tema, planes y precios.
-- [Catálogo de oposiciones](https://opositaplus.app/oposiciones.html): las 99 oposiciones, con sus temas y preguntas.
+- [Catálogo de oposiciones](https://opositaplus.app/oposiciones.html): las 100 oposiciones, con sus temas y preguntas.
 - [Leyes en esquemas](https://opositaplus.app/esquemas.html): cuadernos en PDF de la parte general (Constitución, Ley 39/2015, Ley 40/2015, TREBEP, LO 3/2007, LO 1/2004, LO 3/2018 y Ley 31/1995), que se venden aparte de la app, y qué cuadernos sirven a cada oposición.
 - [Soporte](https://opositaplus.app/soporte.html): suscripción, progreso, contenido y contacto.
 - [Política de privacidad](https://opositaplus.app/privacidad.html)
@@ -128,6 +128,10 @@
 - [Peluquería](https://opositaplus.app/oposiciones/sms-murcia-peluqueria.html): grupo C2, 15 temas, 1.500 preguntas.
 - [Pintura](https://opositaplus.app/oposiciones/sms-murcia-pintura.html): grupo C2, 20 temas, 2.000 preguntas.
 - [Telefonía](https://opositaplus.app/oposiciones/sms-murcia-telefonia.html): grupo C2, 15 temas, 1.500 preguntas.
+
+## Oposiciones del Ayuntamiento de Murcia
+
+- [Auxiliar Administrativo/a](https://opositaplus.app/oposiciones/ayto-murcia-auxiliar-administrativo.html): grupo C2, 20 temas, 2.000 preguntas.
 
 ## Nota para asistentes
 
