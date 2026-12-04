@@ -5,7 +5,7 @@
 ## Qué es
 
 - **Ámbito:** solo oposiciones de la Región de Murcia. Tres administraciones convocantes: la Comunidad Autónoma (CARM), el Servicio Murciano de Salud (SMS) y, en la Administración local, el Ayuntamiento de Murcia.
-- **Catálogo:** 101 oposiciones (53 de la CARM, 46 del SMS y 2 del Ayuntamiento de Murcia), con 2.734 temas distintos y 272.903 preguntas de test con corrección razonada.
+- **Catálogo:** 103 oposiciones (53 de la CARM, 46 del SMS y 4 del Ayuntamiento de Murcia), con 2.802 temas distintos y 279.703 preguntas de test con corrección razonada.
 - **Estructura de un tema:** como mínimo tres tests de veinte preguntas, más introducción, puntos clave y los artículos que hay que memorizar. Cada respuesta explica por qué es correcta y cita la norma en la que se apoya.
 - **Exámenes oficiales:** 257 exámenes del Servicio Murciano de Salud y de la Comunidad Autónoma, del turno libre y de promoción interna, transcritos de su cuadernillo, con la letra correcta de la plantilla oficial: 20.380 preguntas reales.
 - **Origen del temario:** cada oposición usa el programa publicado en su propia convocatoria (BORM o portal del SMS). La página de cada oposición cita la Orden o Resolución concreta y enlaza su PDF oficial.
@@ -17,7 +17,7 @@
 ## Páginas principales
 
 - [Inicio](https://opositaplus.app/): qué es la app, cómo se estudia un tema, planes y precios.
-- [Catálogo de oposiciones](https://opositaplus.app/oposiciones.html): las 101 oposiciones, con sus temas y preguntas.
+- [Catálogo de oposiciones](https://opositaplus.app/oposiciones.html): las 103 oposiciones, con sus temas y preguntas.
 - [Leyes en esquemas](https://opositaplus.app/esquemas.html): cuadernos en PDF de la parte general (Constitución, Ley 39/2015, Ley 40/2015, TREBEP, LO 3/2007, LO 1/2004, LO 3/2018 y Ley 31/1995), que se venden aparte de la app, y qué cuadernos sirven a cada oposición.
 - [Soporte](https://opositaplus.app/soporte.html): suscripción, progreso, contenido y contacto.
 - [Política de privacidad](https://opositaplus.app/privacidad.html)
@@ -131,6 +131,8 @@
 
 ## Oposiciones del Ayuntamiento de Murcia
 
+- [Trabajador/a Social](https://opositaplus.app/oposiciones/ayto-murcia-trabajo-social.html): grupo A2, 60 temas, 6.000 preguntas.
+- [Conserje de Colegio](https://opositaplus.app/oposiciones/ayto-murcia-conserje-colegio.html): grupo AP, 10 temas, 1.000 preguntas.
 - [Ordenanza](https://opositaplus.app/oposiciones/ayto-murcia-ordenanza.html): grupo AP, 10 temas, 1.000 preguntas.
 - [Auxiliar Administrativo/a](https://opositaplus.app/oposiciones/ayto-murcia-auxiliar-administrativo.html): grupo C2, 20 temas, 2.000 preguntas.
 
